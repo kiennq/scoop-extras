@@ -1,11 +1,11 @@
 {
-    "version": "3.7.5",
+    "version": "3.7.8",
     "description": "A REPL environment for interactive development and analysis of Gremlin applications.",
     "homepage": "https://tinkerpop.apache.org",
     "license": "Apache-2.0",
-    "url": "https://www.apache.org/dist/tinkerpop/3.7.5/apache-tinkerpop-gremlin-console-3.7.5-bin.zip",
-    "hash": "sha512:f71b6c60388371a2434e736da8c1fccb5b99d82b5239cfa86a0ac73264eba50e99a5c42340bdeb667915ee7dd381d78fc0f0e2624bfbf80f0e7c06c358fa4c19",
-    "extract_dir": "apache-tinkerpop-gremlin-console-3.7.5",
+    "url": "https://www.apache.org/dist/tinkerpop/3.7.8/apache-tinkerpop-gremlin-console-3.7.8-bin.zip",
+    "hash": "sha512:c72275e7f917f8b1643f4fbcc117951a12088a6166038bddcb9a8205f2b162aa3c214ef612468e3da42ad451b909309535bd969b2f22376c088c3be4f4a1b6a1",
+    "extract_dir": "apache-tinkerpop-gremlin-console-3.7.8",
     "bin": "bin\\gremlin.bat",
     "checkver": {
         "url": "https://www.apache.org/dist/tinkerpop/",
