@@ -1,11 +1,11 @@
 {
-    "version": "3.7.5",
+    "version": "3.7.8",
     "description": "Remotely execute Gremlin against one or more Graph instances hosted within it.",
     "homepage": "https://tinkerpop.apache.org",
     "license": "Apache-2.0",
-    "url": "https://www.apache.org/dist/tinkerpop/3.7.5/apache-tinkerpop-gremlin-server-3.7.5-bin.zip",
-    "hash": "sha512:9cce24e9ef24b3189006c367f91deffc6262049d0a9a8072328e10684e33f8841eee8c304079756bd0b4c065ed4ef4362c044cbe47d92811763417a9b6126a4a",
-    "extract_dir": "apache-tinkerpop-gremlin-server-3.7.5",
+    "url": "https://www.apache.org/dist/tinkerpop/3.7.8/apache-tinkerpop-gremlin-server-3.7.8-bin.zip",
+    "hash": "sha512:ff7f4ea8715cb34d1e4b6943e1efeea636a123308cdfd7be64c326ea0674c3ec1e564affcf1f3bd9e6259452d0ecf2d3b6e7f8a7ca5dfe8b52ae27fe135a9dce",
+    "extract_dir": "apache-tinkerpop-gremlin-server-3.7.8",
     "bin": "bin\\gremlin-server.bat",
     "checkver": {
         "url": "https://www.apache.org/dist/tinkerpop/",
