@@ -1,10 +1,10 @@
 {
-    "version": "3.23.9",
+    "version": "3.23.11",
     "description": "SIP softphone for Windows based on PJSIP stack",
     "homepage": "https://www.microsip.org",
     "license": "GPL-2.0-only",
-    "url": "https://www.microsip.org/download/MicroSIP-Lite-3.23.9.zip",
-    "hash": "c23fed296a9775737cca7746f1ac8ebb8c479feebef21f37dd23203a82695a91",
+    "url": "https://www.microsip.org/download/MicroSIP-Lite-3.23.11.zip",
+    "hash": "ec52138c94b9f2bd767098b45d031026b219cd4d54bc1f6107cef5985c43d855",
     "pre_install": "$manifest.persist | ForEach-Object { New-Item \"$dir\\$_\" -ItemType File -ErrorAction SilentlyContinue | Out-Null }",
     "bin": "MicroSIP.exe",
     "shortcuts": [
