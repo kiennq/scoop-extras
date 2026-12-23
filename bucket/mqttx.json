@@ -1,12 +1,12 @@
 {
-    "version": "1.14.0",
+    "version": "1.14.1",
     "description": "MQTT 5.0 Desktop Client",
     "homepage": "https://mqttx.app",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/emqx/MQTTX/releases/download/v1.14.0/MQTTX.Setup.1.14.0.exe#/dl.7z",
-            "hash": "sha512:2a9ba502baef063aef139f9a1f409a7d30e02d45839b5f38b317ba6cceb1d1804ebf3353b66d527b4b1a1a5757354521676e97589018d492876ef15f1dd486d9",
+            "url": "https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX.Setup.1.14.1.exe#/dl.7z",
+            "hash": "sha512:d1c9d009df0a63b1e7348d706e7d1323ad02c4b6d9a111b72e6ff65970aad410b4103cc82024f0e44845e848f26c7142807d7d13628d46fac62adab42ea93597",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
